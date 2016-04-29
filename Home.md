@@ -11,5 +11,5 @@ $OutFile = Join-Path $DownloadLocation $File
 Invoke-WebRequest -Uri $Uri -OutFile $OutFile
 Unblock-File -Path $Outfile
 Set-Location $DownloadLocation
-.\install-sioresttoolkit.ps1 -Installpath [replacewithyourdestination]
+.\install-SIORestToolkit.ps1 -Installpath [replacewithyourdestination]
 ```
